@@ -1,0 +1,20 @@
+{
+  "evidence_id": "EV_intersection_scene_20260623_173810",
+  "source_image": "test_images\\intersection_scene.jpg",
+  "timestamp": "20260623_173810",
+  "violations": [],
+  "license_plate": null,
+  "processing_info": {
+    "original_path": "test_images\\intersection_scene.jpg",
+    "original_shape": [
+      640,
+      800
+    ],
+    "processed_shape": [
+      640,
+      640
+    ],
+    "timestamp": "2026-06-23T17:38:10.055352",
+    "brightness": 138.44220703125
+  }
+}

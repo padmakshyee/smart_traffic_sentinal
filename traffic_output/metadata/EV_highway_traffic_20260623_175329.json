@@ -1,0 +1,21 @@
+{
+  "evidence_id": "EV_highway_traffic_20260623_175329",
+  "source_image": "test_images\\highway_traffic.jpg",
+  "timestamp": "20260623_175329",
+  "violations_found": 0,
+  "violations": [],
+  "license_plate": null,
+  "processing_info": {
+    "original_path": "test_images\\highway_traffic.jpg",
+    "original_shape": [
+      640,
+      800
+    ],
+    "processed_shape": [
+      640,
+      640
+    ],
+    "timestamp": "2026-06-23T17:53:29.432585",
+    "brightness": 131.445703125
+  }
+}

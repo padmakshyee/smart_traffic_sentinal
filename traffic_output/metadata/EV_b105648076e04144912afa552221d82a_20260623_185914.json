@@ -1,0 +1,22 @@
+{
+  "evidence_id": "EV_b105648076e04144912afa552221d82a_20260623_185914",
+  "timestamp": "20260623_185914",
+  "source_image": "traffic_output\\temp\\b105648076e04144912afa552221d82a.jpg",
+  "evidence_image": "traffic_output\\evidence\\EV_b105648076e04144912afa552221d82a_20260623_185914.jpg",
+  "violations_found": 0,
+  "violations": [],
+  "license_plate": null,
+  "metadata": {
+    "original_path": "traffic_output\\temp\\b105648076e04144912afa552221d82a.jpg",
+    "original_shape": [
+      640,
+      800
+    ],
+    "processed_shape": [
+      640,
+      640
+    ],
+    "timestamp": "2026-06-23T18:59:13.619652",
+    "brightness": 133.19785400390626
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "evidence_id": "EV_real_traffic_1_20260623_174432",
+  "source_image": "test_images\\real_traffic_1.jpg",
+  "timestamp": "20260623_174432",
+  "violations": [],
+  "license_plate": {
+    "text": "KA72DD3709",
+    "confidence": 0.85,
+    "bbox": [
+      0,
+      0,
+      100,
+      50
+    ]
+  }
+}

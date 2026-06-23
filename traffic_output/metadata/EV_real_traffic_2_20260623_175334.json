@@ -1,0 +1,21 @@
+{
+  "evidence_id": "EV_real_traffic_2_20260623_175334",
+  "source_image": "test_images\\real_traffic_2.jpg",
+  "timestamp": "20260623_175334",
+  "violations_found": 0,
+  "violations": [],
+  "license_plate": null,
+  "processing_info": {
+    "original_path": "test_images\\real_traffic_2.jpg",
+    "original_shape": [
+      1200,
+      800
+    ],
+    "processed_shape": [
+      640,
+      640
+    ],
+    "timestamp": "2026-06-23T17:53:33.938291",
+    "brightness": 128.54461145833332
+  }
+}

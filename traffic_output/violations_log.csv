@@ -1,0 +1,2 @@
+Timestamp,Image ID,Violation Type,Vehicle Class,Confidence,License Plate,Details
+2026-06-23T17:53:31.840424,real_motorcycle,helmet_non_compliance,No helmet detected on rider,0.82

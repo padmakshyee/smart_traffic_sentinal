@@ -1,0 +1,32 @@
+{
+  "evidence_id": "EV_578372c25f51473fa9673f846b4b3437_real_motorcycle_20260623_185220",
+  "timestamp": "20260623_185220",
+  "source_image": "traffic_output\\temp\\578372c25f51473fa9673f846b4b3437_real_motorcycle.jpg",
+  "evidence_image": "traffic_output\\evidence\\EV_578372c25f51473fa9673f846b4b3437_real_motorcycle_20260623_185220.jpg",
+  "violations_found": 0,
+  "violations": [],
+  "license_plate": {
+    "text": "GJ50CR8109",
+    "raw_text": "SIMULATED",
+    "confidence": 0.85,
+    "bbox": [
+      0,
+      0,
+      100,
+      50
+    ]
+  },
+  "metadata": {
+    "original_path": "traffic_output\\temp\\578372c25f51473fa9673f846b4b3437_real_motorcycle.jpg",
+    "original_shape": [
+      533,
+      800
+    ],
+    "processed_shape": [
+      640,
+      640
+    ],
+    "timestamp": "2026-06-23T18:52:18.686553",
+    "brightness": 150.1813671875
+  }
+}

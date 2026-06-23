@@ -1,0 +1,30 @@
+{
+  "evidence_id": "EV_real_traffic_1_20260623_175333",
+  "source_image": "test_images\\real_traffic_1.jpg",
+  "timestamp": "20260623_175333",
+  "violations_found": 0,
+  "violations": [],
+  "license_plate": {
+    "text": "GJ30AG2600",
+    "confidence": 0.85,
+    "bbox": [
+      0,
+      0,
+      100,
+      50
+    ]
+  },
+  "processing_info": {
+    "original_path": "test_images\\real_traffic_1.jpg",
+    "original_shape": [
+      534,
+      800
+    ],
+    "processed_shape": [
+      640,
+      640
+    ],
+    "timestamp": "2026-06-23T17:53:31.876092",
+    "brightness": 89.93654962546816
+  }
+}

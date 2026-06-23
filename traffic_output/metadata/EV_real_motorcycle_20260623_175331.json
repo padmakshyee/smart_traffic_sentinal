@@ -1,0 +1,36 @@
+{
+  "evidence_id": "EV_real_motorcycle_20260623_175331",
+  "source_image": "test_images\\real_motorcycle.jpg",
+  "timestamp": "20260623_175331",
+  "violations_found": 1,
+  "violations": [
+    {
+      "type": "helmet_non_compliance",
+      "description": "No helmet detected on rider",
+      "confidence": 0.82
+    }
+  ],
+  "license_plate": {
+    "text": "MH04AH1051",
+    "confidence": 0.85,
+    "bbox": [
+      0,
+      0,
+      100,
+      50
+    ]
+  },
+  "processing_info": {
+    "original_path": "test_images\\real_motorcycle.jpg",
+    "original_shape": [
+      533,
+      800
+    ],
+    "processed_shape": [
+      640,
+      640
+    ],
+    "timestamp": "2026-06-23T17:53:30.325470",
+    "brightness": 146.65302532833022
+  }
+}

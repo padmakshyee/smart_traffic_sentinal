@@ -1,0 +1,21 @@
+{
+  "evidence_id": "EV_motorcycle_scene_20260623_175330",
+  "source_image": "test_images\\motorcycle_scene.jpg",
+  "timestamp": "20260623_175330",
+  "violations_found": 0,
+  "violations": [],
+  "license_plate": null,
+  "processing_info": {
+    "original_path": "test_images\\motorcycle_scene.jpg",
+    "original_shape": [
+      640,
+      800
+    ],
+    "processed_shape": [
+      640,
+      640
+    ],
+    "timestamp": "2026-06-23T17:53:30.015241",
+    "brightness": 144.0391171875
+  }
+}

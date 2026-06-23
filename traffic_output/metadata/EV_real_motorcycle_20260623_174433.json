@@ -1,0 +1,16 @@
+{
+  "evidence_id": "EV_real_motorcycle_20260623_174433",
+  "source_image": "test_images\\real_motorcycle.jpg",
+  "timestamp": "20260623_174433",
+  "violations": [],
+  "license_plate": {
+    "text": "KA39GH1061",
+    "confidence": 0.85,
+    "bbox": [
+      0,
+      0,
+      100,
+      50
+    ]
+  }
+}
